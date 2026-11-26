@@ -2,7 +2,7 @@ The `NgScrollbarDocument` service is used to attach scrollbar on the root docume
 
 ```ts
 import { Component, inject, afterNextRender } from '@angular/core';
-import { NgScrollbarDocument } from 'ngx-scrollbar';
+import { NgScrollbarDocument } from '@solidexpert/ngx-scrollbar';
 
 @Component({
   selector: 'app-root',

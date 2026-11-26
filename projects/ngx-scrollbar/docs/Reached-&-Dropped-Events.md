@@ -20,8 +20,8 @@ The `NgScrollReached` directive can be used by selecting one or more of the foll
 **Example**
 
 ```ts
-import { NgScrollbar } from 'ngx-scrollbar';
-import { NgScrollReachDrop } from 'ngx-scrollbar/reached-event';
+import { NgScrollbar } from '@solidexpert/ngx-scrollbar';
+import { NgScrollReachDrop } from '@solidexpert/ngx-scrollbar/reached-event';
 
 @Component({
   selector: 'example-component',

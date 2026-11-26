@@ -1,5 +1,5 @@
 import { Directive, inject, effect } from '@angular/core';
-import { ViewportAdapter } from 'ngx-scrollbar';
+import { ViewportAdapter } from '@solidexpert/ngx-scrollbar';
 
 @Directive({
   host: {

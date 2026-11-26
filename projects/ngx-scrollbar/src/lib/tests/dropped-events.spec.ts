@@ -1,13 +1,13 @@
 import { ComponentFixture, TestBed } from '@angular/core/testing';
 import { By } from '@angular/platform-browser';
-import { Component, signal, WritableSignal } from '@angular/core';
+import { Component, signal, WritableSignal, ChangeDetectionStrategy } from '@angular/core';
 import { BidiModule } from '@angular/cdk/bidi';
 import { firstValueFrom } from 'rxjs';
 import { outputToObservable } from '@angular/core/rxjs-interop';
 import { vi } from 'vitest';
-import { NgScrollbar, NgScrollbarModule, ViewportAdapter } from 'ngx-scrollbar';
-import { NgScrollReachDrop } from 'ngx-scrollbar/reached-event';
-import { SmoothScrollToOptions } from 'ngx-scrollbar/smooth-scroll';
+import { NgScrollbar, NgScrollbarModule, ViewportAdapter } from '@solidexpert/ngx-scrollbar';
+import { NgScrollReachDrop } from '@solidexpert/ngx-scrollbar/reached-event';
+import { SmoothScrollToOptions } from '@solidexpert/ngx-scrollbar/smooth-scroll';
 
 @Component({
   template: `
@@ -25,6 +25,7 @@ import { SmoothScrollToOptions } from 'ngx-scrollbar/smooth-scroll';
       <div style="width: 300px; height: 300px"></div>
     </ng-scrollbar>
   `,
+  changeDetection: ChangeDetectionStrategy.Eager,
   imports: [BidiModule, NgScrollbarModule, NgScrollReachDrop]
 })
 class TestComponent {
@@ -62,6 +63,8 @@ describe('Dropped Events Directives', () => {
   };
 
   it('[DroppedOffset]: should emit (droppedTop) (droppedBottom) (droppedStart) (droppedEnd)', async () => {
+    await firstValueFrom(outputToObservable(adapter.afterInit));
+    fixture.detectChanges();
     await verifyScroll('top', { top: 0, duration: 0 }, { top: 11, duration: 50 });
     await verifyScroll('bottom', { bottom: 0, duration: 0 }, { bottom: 11, duration: 50 });
     await verifyScroll('end', { end: 0, duration: 0 }, { end: 11, duration: 50 });

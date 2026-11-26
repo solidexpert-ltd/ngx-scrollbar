@@ -1,7 +1,7 @@
 import { ChangeDetectionStrategy, Component } from '@angular/core';
 import { MatCardModule } from '@angular/material/card';
 import { MatButtonModule } from '@angular/material/button';
-import { NgScrollbarModule } from 'ngx-scrollbar';
+import { NgScrollbarModule } from '@solidexpert/ngx-scrollbar';
 
 @Component({
   host: {

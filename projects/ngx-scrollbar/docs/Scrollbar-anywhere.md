@@ -3,7 +3,7 @@ When working with third-party libraries or other components where you cannot mod
 **Example:** 
 
 ```ts
-import { NgScrollbarAnywhere, NgScrollbar, NgScrollbarRef } from 'ngx-scrollbar';
+import { NgScrollbarAnywhere, NgScrollbar, NgScrollbarRef } from '@solidexpert/ngx-scrollbar';
 
 @Component({
   selector: 'app-home-page',
@@ -25,7 +25,7 @@ export class HomePageComponent {
 **Example:**
 
 ```ts
-import { NgScrollbarAnywhere, NgScrollbarExt, NgScrollbarRef } from 'ngx-scrollbar';
+import { NgScrollbarAnywhere, NgScrollbarExt, NgScrollbarRef } from '@solidexpert/ngx-scrollbar';
 
 @Component({
   selector: 'app-home-page',

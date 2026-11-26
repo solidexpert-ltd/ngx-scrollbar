@@ -1,6 +1,6 @@
 import { ChangeDetectionStrategy, Component } from '@angular/core';
 import { AgGridAngular } from 'ag-grid-angular';
-import { NgScrollbarExt } from 'ngx-scrollbar';
+import { NgScrollbarExt } from '@solidexpert/ngx-scrollbar';
 import {
   Theme,
   ModuleRegistry,

@@ -1,6 +1,6 @@
 import { TestBed } from '@angular/core/testing';
 import { PLATFORM_ID } from '@angular/core';
-import { provideScrollbarPolyfill } from 'ngx-scrollbar';
+import { provideScrollbarPolyfill } from '@solidexpert/ngx-scrollbar';
 import { ScrollbarManager } from '../utils/scrollbar-manager';
 
 describe('ScrollbarManager Service', () => {

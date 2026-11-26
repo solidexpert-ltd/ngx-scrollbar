@@ -12,7 +12,7 @@ import {
   OutputEmitterRef,
   ChangeDetectionStrategy
 } from '@angular/core';
-import { ViewportAdapter } from 'ngx-scrollbar';
+import { ViewportAdapter } from '@solidexpert/ngx-scrollbar';
 import { ReachedEvent } from './reached.model';
 
 @Component({

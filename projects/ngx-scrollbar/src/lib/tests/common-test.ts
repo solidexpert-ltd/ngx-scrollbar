@@ -1,4 +1,4 @@
-import { NgScrollbar } from 'ngx-scrollbar';
+import { NgScrollbar } from '@solidexpert/ngx-scrollbar';
 import { signal } from '@angular/core';
 import { Direction } from '@angular/cdk/bidi';
 

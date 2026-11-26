@@ -8,7 +8,7 @@ import {
   ElementRef,
   ChangeDetectionStrategy
 } from '@angular/core';
-import { SmoothScrollElement, SmoothScrollToElementOptions, SmoothScrollToOptions } from 'ngx-scrollbar/smooth-scroll';
+import { SmoothScrollElement, SmoothScrollToElementOptions, SmoothScrollToOptions } from '@solidexpert/ngx-scrollbar/smooth-scroll';
 import { ViewportAdapter, ScrollContent } from './viewport';
 import { NgScrollbarCore } from './ng-scrollbar-core';
 import { Scrollbars } from './scrollbars/scrollbars';

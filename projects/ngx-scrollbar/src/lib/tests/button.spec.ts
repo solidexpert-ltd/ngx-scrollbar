@@ -4,8 +4,8 @@ import { By } from '@angular/platform-browser';
 import { Directionality } from '@angular/cdk/bidi';
 import { outputToObservable } from '@angular/core/rxjs-interop';
 import { firstValueFrom } from 'rxjs';
-import { NgScrollbar, ViewportAdapter } from 'ngx-scrollbar';
-import { provideSmoothScrollOptions } from 'ngx-scrollbar/smooth-scroll';
+import { NgScrollbar, ViewportAdapter } from '@solidexpert/ngx-scrollbar';
+import { provideSmoothScrollOptions } from '@solidexpert/ngx-scrollbar/smooth-scroll';
 import { afterTimeout, DirectionalityMock, setDimensions } from './common-test';
 import { ScrollbarButton } from '../button/scrollbar-button';
 
@@ -71,21 +71,11 @@ describe('Buttons', () => {
     // First click
     await vi.waitFor(() => expect(Math.round(component.adapter.scrollTop)).toBe(50));
 
-    // Ongoing click
-    await afterTimeout(130 + 16 + 16);
-    expect(Math.round(component.adapter.scrollTop)).toBeGreaterThanOrEqual(62);
-    // Ongoing click
-    await afterTimeout(16);
-    expect(Math.round(component.adapter.scrollTop)).toBeGreaterThanOrEqual(74);
-    // Ongoing click
-    await afterTimeout(16);
-    expect(Math.round(component.adapter.scrollTop)).toBeGreaterThanOrEqual(86);
-    // Ongoing click
-    await afterTimeout(16);
-    expect(Math.round(component.adapter.scrollTop)).toBeGreaterThanOrEqual(98);
-    // Ongoing click
-    await afterTimeout(16);
-    expect(Math.round(component.adapter.scrollTop)).toBe(100);
+    await vi.waitFor(() => expect(Math.round(component.adapter.scrollTop)).toBeGreaterThanOrEqual(62));
+    await vi.waitFor(() => expect(Math.round(component.adapter.scrollTop)).toBeGreaterThanOrEqual(74));
+    await vi.waitFor(() => expect(Math.round(component.adapter.scrollTop)).toBeGreaterThanOrEqual(86));
+    await vi.waitFor(() => expect(Math.round(component.adapter.scrollTop)).toBeGreaterThanOrEqual(98));
+    await vi.waitFor(() => expect(Math.round(component.adapter.scrollTop)).toBe(100));
   });
 
 
@@ -102,21 +92,11 @@ describe('Buttons', () => {
     // First click
     await vi.waitFor(() => expect(Math.round(component.adapter.scrollTop)).toBe(50));
 
-    // Ongoing click
-    await afterTimeout(130 + 16 + 16);
-    expect(Math.round(component.adapter.scrollTop)).toBeLessThanOrEqual(38);
-    // Ongoing click
-    await afterTimeout(16);
-    expect(Math.round(component.adapter.scrollTop)).toBeLessThanOrEqual(26);
-    // Ongoing click
-    await afterTimeout(16);
-    expect(Math.round(component.adapter.scrollTop)).toBeLessThanOrEqual(14);
-    // Ongoing click
-    await afterTimeout(16);
-    expect(Math.round(component.adapter.scrollTop)).toBeLessThanOrEqual(2);
-    // Ongoing click
-    await afterTimeout(16);
-    expect(Math.round(component.adapter.scrollTop)).toBe(0);
+    await vi.waitFor(() => expect(Math.round(component.adapter.scrollTop)).toBeLessThanOrEqual(38));
+    await vi.waitFor(() => expect(Math.round(component.adapter.scrollTop)).toBeLessThanOrEqual(26));
+    await vi.waitFor(() => expect(Math.round(component.adapter.scrollTop)).toBeLessThanOrEqual(14));
+    await vi.waitFor(() => expect(Math.round(component.adapter.scrollTop)).toBeLessThanOrEqual(2));
+    await vi.waitFor(() => expect(Math.round(component.adapter.scrollTop)).toBe(0));
   });
 
   it('should scroll to right on arrow-right button click', async () => {

@@ -20,9 +20,9 @@ import {
   ScrollbarVisibility,
   ScrollbarAppearance,
   ScrollbarOrientation
-} from 'ngx-scrollbar';
-import { NgScrollReachDrop } from 'ngx-scrollbar/reached-event';
-import { NgScrollHoverVisibility } from 'ngx-scrollbar/addons';
+} from '@solidexpert/ngx-scrollbar';
+import { NgScrollReachDrop } from '@solidexpert/ngx-scrollbar/reached-event';
+import { NgScrollHoverVisibility } from '@solidexpert/ngx-scrollbar/addons';
 import { NzResizableModule, NzResizeDirection, NzResizeEvent } from 'ng-zorro-antd/resizable';
 
 import { NzIconModule } from 'ng-zorro-antd/icon';

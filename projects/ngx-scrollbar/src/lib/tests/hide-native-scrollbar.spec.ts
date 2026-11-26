@@ -1,5 +1,5 @@
 import { ComponentFixture, TestBed } from '@angular/core/testing';
-import { NgScrollbar } from 'ngx-scrollbar';
+import { NgScrollbar } from '@solidexpert/ngx-scrollbar';
 import { setDimensions } from './common-test';
 
 describe('Native scrollbars', () => {

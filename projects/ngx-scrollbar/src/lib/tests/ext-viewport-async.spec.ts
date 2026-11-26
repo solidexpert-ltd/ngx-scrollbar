@@ -1,13 +1,14 @@
 import { ComponentFixture, TestBed } from '@angular/core/testing';
 import { By } from '@angular/platform-browser';
-import { Component, DebugElement, input, InputSignal, signal } from '@angular/core';
+import { Component, DebugElement, input, InputSignal, signal, ChangeDetectionStrategy } from '@angular/core';
 import { outputToObservable } from '@angular/core/rxjs-interop';
-import { NgScrollbarExt, NgScrollbarModule, ViewportAdapter } from 'ngx-scrollbar';
+import { NgScrollbarExt, NgScrollbarModule, ViewportAdapter } from '@solidexpert/ngx-scrollbar';
 import { firstValueFrom } from 'rxjs';
 import { afterTimeout } from './common-test';
 
 @Component({
   selector: 'sample-lib',
+  changeDetection: ChangeDetectionStrategy.Eager,
   template: `
     @if (show()) {
       <div class="my-custom-viewport" style="background:green; width: 100px; height: 100px">
@@ -31,6 +32,7 @@ class SampleLibComponent {
 
 @Component({
   imports: [NgScrollbarModule, SampleLibComponent],
+  changeDetection: ChangeDetectionStrategy.Eager,
   template: `
     <ng-scrollbar [externalViewport]="externalViewport"
                   [externalContentWrapper]="externalContentWrapper"
@@ -73,6 +75,7 @@ describe('<ng-scrollbar externalViewport asyncViewport>', () => {
     expect(scrollbarCmp.skipInit).toBeTruthy();
     expect(scrollbarCmp.viewportRef).toBeUndefined();
     component.showViewport.set(true);
+    fixture.detectChanges();
     await firstValueFrom(outputToObservable(adapter.afterInit));
     expect(scrollbarCmp.viewportRef).toBeDefined();
   });
@@ -84,6 +87,7 @@ describe('<ng-scrollbar externalViewport asyncViewport>', () => {
     expect(scrollbarCmp.skipInit).toBeTruthy();
     expect(scrollbarCmp.viewportRef).toBeUndefined();
     component.showViewport.set(true);
+    fixture.detectChanges();
     await firstValueFrom(outputToObservable(adapter.afterInit));
     expect(scrollbarCmp.viewportRef).toBeDefined();
   });
@@ -96,6 +100,7 @@ describe('<ng-scrollbar externalViewport asyncViewport>', () => {
     expect(scrollbarCmp.skipInit).toBeTruthy();
     expect(scrollbarCmp.viewportRef).toBeUndefined();
     component.showViewport.set(true);
+    fixture.detectChanges();
     await firstValueFrom(outputToObservable(adapter.afterInit));
     expect(scrollbarCmp.viewportRef).toBeDefined();
   });
@@ -109,11 +114,13 @@ describe('<ng-scrollbar externalViewport asyncViewport>', () => {
     expect(scrollbarCmp.skipInit).toBeTruthy();
     expect(scrollbarCmp.viewportRef).toBeUndefined();
     component.showViewport.set(true);
+    fixture.detectChanges();
     await firstValueFrom(outputToObservable(adapter.afterInit));
     expect(scrollbarCmp.viewportRef).toBeDefined();
 
     // Mock library removes the content (such as dropdown)
     component.showViewport.set(false);
+    fixture.detectChanges();
     await afterTimeout(100);
     expect(scrollbarCmp.viewportRef).toBeNull();
   });
@@ -127,11 +134,13 @@ describe('<ng-scrollbar externalViewport asyncViewport>', () => {
     expect(scrollbarCmp.skipInit).toBeTruthy();
     expect(scrollbarCmp.viewportRef).toBeUndefined();
     component.showViewport.set(true);
+    fixture.detectChanges();
     await firstValueFrom(outputToObservable(adapter.afterInit));
     expect(scrollbarCmp.viewportRef).toBeDefined();
 
     // Mock library removes the content (such as dropdown)
     component.showContentWrapper.set(false);
+    fixture.detectChanges();
     await afterTimeout(100);
     expect(scrollbarCmp.viewportRef).toBeNull();
   });
@@ -145,11 +154,13 @@ describe('<ng-scrollbar externalViewport asyncViewport>', () => {
     expect(scrollbarCmp.skipInit).toBeTruthy();
     expect(scrollbarCmp.viewportRef).toBeUndefined();
     component.showViewport.set(true);
+    fixture.detectChanges();
     await firstValueFrom(outputToObservable(adapter.afterInit));
     expect(scrollbarCmp.viewportRef).toBeDefined();
 
     // Mock library removes the content (such as dropdown)
     component.showSpacer.set(false);
+    fixture.detectChanges();
     await afterTimeout(100);
     expect(scrollbarCmp.viewportRef).toBeNull();
   });

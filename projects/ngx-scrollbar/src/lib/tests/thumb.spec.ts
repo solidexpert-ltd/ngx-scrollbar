@@ -4,7 +4,7 @@ import { By } from '@angular/platform-browser';
 import { Directionality } from '@angular/cdk/bidi';
 import { outputToObservable } from '@angular/core/rxjs-interop';
 import { firstValueFrom } from 'rxjs';
-import { NgScrollbar, ViewportAdapter } from 'ngx-scrollbar';
+import { NgScrollbar, ViewportAdapter } from '@solidexpert/ngx-scrollbar';
 import { ThumbAdapter } from '../thumb/thumb-adapter';
 import { ScrollbarManager } from '../utils/scrollbar-manager';
 import { DirectionalityMock, setDimensions } from './common-test';

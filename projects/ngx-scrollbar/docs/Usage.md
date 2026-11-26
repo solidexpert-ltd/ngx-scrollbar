@@ -1,9 +1,9 @@
 ## Installation
 
-To install `ngx-scrollbar`, along with its dependency `@angular/cdk`, you can use **npm**:
+To install `@solidexpert/ngx-scrollbar`, along with its dependency `@angular/cdk`, you can use **npm**:
 
 ```bash
-npm i ngx-scrollbar @angular/cdk
+npm i @solidexpert/ngx-scrollbar @angular/cdk
 ```
 
 ## Usage
@@ -11,7 +11,7 @@ npm i ngx-scrollbar @angular/cdk
 After installation, import `NgScrollbarModule` into your component imports:
 
 ```js
-import { NgScrollbarModule } from 'ngx-scrollbar';
+import { NgScrollbarModule } from '@solidexpert/ngx-scrollbar';
 
 @Component({
   selector: 'app-root',

@@ -17,7 +17,7 @@ import {
   EffectCleanupRegisterFn,
   InputSignalWithTransform
 } from '@angular/core';
-import { ViewportAdapter } from 'ngx-scrollbar';
+import { ViewportAdapter } from '@solidexpert/ngx-scrollbar';
 import { ReachDropObserver } from './reach-drop-observer';
 import { ReachedEvent } from './reached.model';
 

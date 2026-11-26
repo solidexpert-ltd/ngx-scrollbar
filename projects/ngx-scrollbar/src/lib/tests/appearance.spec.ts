@@ -2,7 +2,7 @@ import { ComponentFixture, TestBed } from '@angular/core/testing';
 import { Directionality } from '@angular/cdk/bidi';
 import { outputToObservable } from '@angular/core/rxjs-interop';
 import { firstValueFrom } from 'rxjs';
-import { NgScrollbar, ViewportAdapter } from 'ngx-scrollbar';
+import { NgScrollbar, ViewportAdapter } from '@solidexpert/ngx-scrollbar';
 import { DirectionalityMock, setDimensions } from './common-test';
 
 describe('Appearance [native / compact] styles', () => {

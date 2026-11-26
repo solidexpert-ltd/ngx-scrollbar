@@ -3,7 +3,7 @@ import { DebugElement } from '@angular/core';
 import { By } from '@angular/platform-browser';
 import { outputToObservable } from '@angular/core/rxjs-interop';
 import { vi } from 'vitest';
-import { NgScrollbar, ViewportAdapter } from 'ngx-scrollbar';
+import { NgScrollbar, ViewportAdapter } from '@solidexpert/ngx-scrollbar';
 import { firstValueFrom } from 'rxjs';
 import { afterTimeout, setDimensions } from './common-test';
 

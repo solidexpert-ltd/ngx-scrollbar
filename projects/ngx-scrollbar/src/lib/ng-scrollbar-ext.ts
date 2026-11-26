@@ -18,7 +18,7 @@ import {
   WritableSignal,
   ChangeDetectionStrategy
 } from '@angular/core';
-import { SmoothScrollElement, SmoothScrollToElementOptions, SmoothScrollToOptions } from 'ngx-scrollbar/smooth-scroll';
+import { SmoothScrollElement, SmoothScrollToElementOptions, SmoothScrollToOptions } from '@solidexpert/ngx-scrollbar/smooth-scroll';
 import { ScrollViewport, ViewportAdapter } from './viewport';
 
 @Component({

@@ -21,6 +21,7 @@
           "builder": "@angular/build:application",
           "options": {
             "browser": "projects/ngx-scrollbar-demo/src/main.ts",
+            "polyfills": ["zone.js"],
             "tsConfig": "projects/ngx-scrollbar-demo/tsconfig.app.json",
             "inlineStyleLanguage": "scss",
             "assets": [
@@ -117,6 +118,7 @@
         "test": {
           "builder": "@angular/build:unit-test",
           "options": {
+            "polyfills": ["zone.js"],
             "tsConfig": "projects/ngx-scrollbar/tsconfig.spec.json",
             "browsers": [
               "ChromiumHeadless"

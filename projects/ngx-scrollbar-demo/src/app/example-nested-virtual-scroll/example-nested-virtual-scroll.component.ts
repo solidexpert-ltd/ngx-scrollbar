@@ -2,8 +2,8 @@ import { Component, ChangeDetectionStrategy } from '@angular/core';
 import { ScrollingModule } from '@angular/cdk/scrolling';
 import { MatCardModule } from '@angular/material/card';
 import { MatSelectModule } from '@angular/material/select';
-import { NgScrollbarModule } from 'ngx-scrollbar';
-import { NgScrollbarCdkVirtualScroll } from 'ngx-scrollbar/cdk';
+import { NgScrollbarModule } from '@solidexpert/ngx-scrollbar';
+import { NgScrollbarCdkVirtualScroll } from '@solidexpert/ngx-scrollbar/cdk';
 import { CardComponent } from './card/card.component';
 
 @Component({

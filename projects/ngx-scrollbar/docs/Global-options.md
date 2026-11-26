@@ -2,7 +2,7 @@ To override the default scrollbar options for all scrollbar components across th
 
 ```ts
 import { ApplicationConfig } from '@angular/core';
-import { provideScrollbarOptions } from 'ngx-scrollbar';
+import { provideScrollbarOptions } from '@solidexpert/ngx-scrollbar';
 
 export const appConfig: ApplicationConfig = {
   providers: [

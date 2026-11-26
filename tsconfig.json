@@ -8,22 +8,22 @@
     "noPropertyAccessFromIndexSignature": true,
     "noImplicitReturns": true,
     "paths": {
-      "ngx-scrollbar": [
+      "@solidexpert/ngx-scrollbar": [
         "./projects/ngx-scrollbar/src/public-api"
       ],
-      "ngx-scrollbar/smooth-scroll": [
+      "@solidexpert/ngx-scrollbar/smooth-scroll": [
         "./projects/ngx-scrollbar/smooth-scroll/src/public_api"
       ],
-      "ngx-scrollbar/reached-event": [
+      "@solidexpert/ngx-scrollbar/reached-event": [
         "./projects/ngx-scrollbar/reached-event/src/public_api"
       ],
-      "ngx-scrollbar/cdk": [
+      "@solidexpert/ngx-scrollbar/cdk": [
         "./projects/ngx-scrollbar/cdk/src/public_api"
       ],
-      "ngx-scrollbar/mat": [
+      "@solidexpert/ngx-scrollbar/mat": [
         "./projects/ngx-scrollbar/mat/src/public_api"
       ],
-      "ngx-scrollbar/addons": [
+      "@solidexpert/ngx-scrollbar/addons": [
         "./projects/ngx-scrollbar/addons/src/public_api"
       ]
     },

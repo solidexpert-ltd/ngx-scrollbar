@@ -9,7 +9,7 @@ import {
 } from '@angular/core';
 import { ActivatedRoute } from '@angular/router';
 import { Subscription, tap } from 'rxjs';
-import { ViewportAdapter } from 'ngx-scrollbar';
+import { ViewportAdapter } from '@solidexpert/ngx-scrollbar';
 import { AnchorLinkComponent } from '../anchor-link/anchor-link.component';
 import { ScrollContent } from '../scroll-content.directive';
 

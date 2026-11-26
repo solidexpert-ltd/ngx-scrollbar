@@ -4,7 +4,7 @@ import { MatCardModule } from '@angular/material/card';
 import { MatInputModule } from '@angular/material/input';
 import { MatFormFieldModule } from '@angular/material/form-field';
 import { MatTimepickerModule } from '@angular/material/timepicker';
-import { NgScrollbarMatTimepicker } from 'ngx-scrollbar/mat';
+import { NgScrollbarMatTimepicker } from '@solidexpert/ngx-scrollbar/mat';
 
 @Component({
   selector: 'app-example-mat-timepicker',

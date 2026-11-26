@@ -1,5 +1,5 @@
 import { ComponentFixture, TestBed } from '@angular/core/testing';
-import { NgScrollbar, provideScrollbarOptions, ViewportAdapter } from 'ngx-scrollbar';
+import { NgScrollbar, provideScrollbarOptions, ViewportAdapter } from '@solidexpert/ngx-scrollbar';
 
 describe('Global options', () => {
   let adapter: ViewportAdapter;

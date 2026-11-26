@@ -13,6 +13,8 @@
 [![NPM Downloads](https://img.shields.io/npm/dm/ngx-scrollbar.svg)](https://www.npmjs.com/package/ngx-scrollbar)
 [![License](https://img.shields.io/npm/l/express.svg?maxAge=2592000)](/LICENSE)
 
+Maintained by [solidexpert-ltd](https://github.com/solidexpert-ltd). Upstream: https://github.com/MurhafSousli/ngx-scrollbar
+
 Custom overlay-scrollbars with native scrolling mechanism for Angular, it also provides a cross-browser smooth scroll directive.
 
 ***
@@ -68,7 +70,11 @@ ___
 
 ## Issues
 
-If you identify any errors in the library, or have an idea for an improvement, please open an [issue](https://github.com/MurhafSousli/ngx-scrollbar/issues).
+If you identify any errors in the library, or have an idea for an improvement, please open an [issue](https://github.com/solidexpert-ltd/ngx-scrollbar/issues).
+
+## Maintainers
+
+Maintained by [solidexpert-ltd](https://github.com/solidexpert-ltd). Original project: https://github.com/MurhafSousli/ngx-scrollbar
 
 ## Author
 

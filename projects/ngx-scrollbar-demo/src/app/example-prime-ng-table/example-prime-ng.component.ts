@@ -3,7 +3,7 @@ import { FormsModule } from '@angular/forms';
 import { MatCardModule } from '@angular/material/card';
 import { TableModule } from 'primeng/table';
 import { SelectModule } from 'primeng/select';
-import { NgScrollbarExt, NgScrollbarAsyncViewport, NgScrollbarAnywhere, NgScrollbarRef } from 'ngx-scrollbar';
+import { NgScrollbarExt, NgScrollbarAsyncViewport, NgScrollbarAnywhere, NgScrollbarRef } from '@solidexpert/ngx-scrollbar';
 import { Chance } from 'chance';
 
 interface Column {

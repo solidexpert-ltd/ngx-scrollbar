@@ -12,7 +12,7 @@ import {
   SmoothScrollManager,
   SmoothScrollToOptions,
   SmoothScrollToElementOptions
-} from 'ngx-scrollbar/smooth-scroll';
+} from '@solidexpert/ngx-scrollbar/smooth-scroll';
 import { ScrollbarVisibility, ScrollbarOrientation } from '../ng-scrollbar.model';
 import { ElementDimension, ScrollbarDragging, ViewportClasses } from '../utils/common';
 import { ScrollbarInputOutputs } from './scrollbar-input-outputs';

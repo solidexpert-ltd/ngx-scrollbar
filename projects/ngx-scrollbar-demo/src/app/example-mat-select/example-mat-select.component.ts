@@ -2,7 +2,7 @@ import { ChangeDetectionStrategy, Component } from '@angular/core';
 import { MatOptionModule } from '@angular/material/core';
 import { MatCardModule } from '@angular/material/card';
 import { MatSelectModule } from '@angular/material/select';
-import { NgScrollbarMatSelect } from 'ngx-scrollbar/mat';
+import { NgScrollbarMatSelect } from '@solidexpert/ngx-scrollbar/mat';
 import { Chance } from 'chance';
 
 @Component({

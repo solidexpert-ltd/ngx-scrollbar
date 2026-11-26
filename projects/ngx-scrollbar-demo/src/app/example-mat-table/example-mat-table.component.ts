@@ -1,7 +1,7 @@
 import { ChangeDetectionStrategy, Component } from '@angular/core';
 import { MatTableModule } from '@angular/material/table';
 import { MatCardModule } from '@angular/material/card';
-import { NgScrollbar } from 'ngx-scrollbar';
+import { NgScrollbar } from '@solidexpert/ngx-scrollbar';
 
 export interface PeriodicElement {
   name: string;

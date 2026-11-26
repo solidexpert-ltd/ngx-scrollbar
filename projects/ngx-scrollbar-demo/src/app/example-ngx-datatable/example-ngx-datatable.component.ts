@@ -1,7 +1,7 @@
 import { ChangeDetectionStrategy, Component, signal, WritableSignal } from '@angular/core';
 import { MatCard } from '@angular/material/card';
 import { NgxDatatableModule, ColumnMode } from '@swimlane/ngx-datatable';
-import { NgScrollbarExt } from 'ngx-scrollbar';
+import { NgScrollbarExt } from '@solidexpert/ngx-scrollbar';
 
 interface Employee {
   name: string;

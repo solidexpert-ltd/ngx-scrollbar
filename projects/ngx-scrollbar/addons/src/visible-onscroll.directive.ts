@@ -8,7 +8,7 @@ import {
   InputSignalWithTransform
 } from '@angular/core';
 import { Subscription, animationFrameScheduler, fromEvent, tap, debounceTime, throttleTime } from 'rxjs';
-import { ViewportAdapter, NgScrollbarOptions, NG_SCROLLBAR_OPTIONS } from 'ngx-scrollbar';
+import { ViewportAdapter, NgScrollbarOptions, NG_SCROLLBAR_OPTIONS } from '@solidexpert/ngx-scrollbar';
 
 @Directive({
   selector: 'ng-scrollbar[visibleOnScroll]'

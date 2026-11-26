@@ -5,7 +5,7 @@ The appearance of the custom scrollbar can be entirely tailored by overriding sp
 The recommended way to apply these overrides globally is by using the @include scrollbar.ng-scrollbar-overrides(...) mixin within a global style file (e.g., styles.scss).
 
 ```scss
-@use 'ngx-scrollbar' as scrollbar;
+@use '@solidexpert/ngx-scrollbar' as scrollbar;
 
 :root {
   @include scrollbar.ng-scrollbar-overrides((

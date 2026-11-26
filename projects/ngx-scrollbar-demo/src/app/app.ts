@@ -13,7 +13,7 @@ import { MatListModule } from '@angular/material/list';
 import { MatButtonModule } from '@angular/material/button';
 import { MatToolbarModule } from '@angular/material/toolbar';
 import { MatSidenavModule } from '@angular/material/sidenav';
-import { NgScrollbarModule } from 'ngx-scrollbar';
+import { NgScrollbarModule } from '@solidexpert/ngx-scrollbar';
 
 import { FooterComponent } from './shared/footer/footer.component';
 import { SponsorsComponent } from './sponsors/sponsors.component';

@@ -4,7 +4,7 @@ import { MatCardModule } from '@angular/material/card';
 import { MatInputModule } from '@angular/material/input';
 import { MatFormFieldModule } from '@angular/material/form-field';
 import { MatAutocompleteModule } from '@angular/material/autocomplete';
-import { NgScrollbarMatAutocomplete } from 'ngx-scrollbar/mat';
+import { NgScrollbarMatAutocomplete } from '@solidexpert/ngx-scrollbar/mat';
 
 @Component({
   selector: 'app-example-mat-autocomplete',

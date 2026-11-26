@@ -5,7 +5,7 @@ import {
   NgScrollbarOptions,
   NgScrollbarAnywhere,
   ScrollbarInputOutputs
-} from 'ngx-scrollbar';
+} from '@solidexpert/ngx-scrollbar';
 
 export class PopupScrollbar extends ScrollbarInputOutputs {
 

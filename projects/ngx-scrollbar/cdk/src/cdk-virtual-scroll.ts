@@ -1,6 +1,6 @@
 import { Directive, inject, effect, untracked, Signal, contentChild } from '@angular/core';
 import { CdkVirtualScrollableElement, CdkVirtualScrollViewport } from '@angular/cdk/scrolling';
-import { NgScrollbarExt } from 'ngx-scrollbar';
+import { NgScrollbarExt } from '@solidexpert/ngx-scrollbar';
 
 @Directive({
   selector: 'ng-scrollbar[externalViewport][cdkVirtualScrollViewport]'

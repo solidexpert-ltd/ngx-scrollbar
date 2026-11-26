@@ -1,6 +1,6 @@
 import { ComponentFixture, TestBed } from '@angular/core/testing';
 import { vi } from 'vitest';
-import { NgScrollbar } from 'ngx-scrollbar';
+import { NgScrollbar } from '@solidexpert/ngx-scrollbar';
 import { ViewportClasses } from '../utils/common';
 import { setDimensions } from './common-test';
 

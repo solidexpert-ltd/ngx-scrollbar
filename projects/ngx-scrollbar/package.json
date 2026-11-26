@@ -1,18 +1,21 @@
 {
-  "name": "ngx-scrollbar",
-  "version": "19.1.5",
+  "name": "@solidexpert/ngx-scrollbar",
+  "version": "22.0.0",
   "license": "MIT",
-  "homepage": "https://ngx-scrollbar.netlify.app/",
+  "homepage": "https://github.com/solidexpert-ltd/ngx-scrollbar",
   "author": {
     "name": "Murhaf Sousli",
     "url": "http://github.com/murhafsousli"
   },
   "repository": {
     "type": "git",
-    "url": "https://github.com/MurhafSousli/ngx-scrollbar"
+    "url": "https://github.com/solidexpert-ltd/ngx-scrollbar"
   },
   "bugs": {
-    "url": "http://github.com/murhafsousli/ngx-scrollbar/issues"
+    "url": "https://github.com/solidexpert-ltd/ngx-scrollbar/issues"
+  },
+  "engines": {
+    "node": "^22.22.3 || ^24.15.0 || >=26"
   },
   "exports": {
     ".": {
@@ -25,9 +28,9 @@
     "scroll-reached"
   ],
   "peerDependencies": {
-    "@angular/common": ">=20.0.0",
-    "@angular/core": ">=20.0.0",
-    "@angular/cdk": ">=20.0.0",
+    "@angular/common": ">=22.0.0",
+    "@angular/core": ">=22.0.0",
+    "@angular/cdk": ">=22.0.0",
     "rxjs": ">=7.0.0"
   },
   "dependencies": {

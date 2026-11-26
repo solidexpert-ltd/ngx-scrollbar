@@ -35,7 +35,7 @@ As of version **v14.1.1**, the polyfill is included with `ngx-scrollbar`. To hos
 Next, set the polyfill path in your `app.config` file:
 
 ```ts
-import { provideScrollbarPolyfill } from 'ngx-scrollbar';
+import { provideScrollbarPolyfill } from '@solidexpert/ngx-scrollbar';
 
 export const appConfig: ApplicationConfig = {
   providers: [
