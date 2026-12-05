@@ -1,3 +1,9 @@
+<!-- solidexpert-ecosystem-start -->
+[![npm version](https://img.shields.io/npm/v/%40solidexpert%2Fngx-scrollbar?color=cb3837&label=npm)](https://www.npmjs.com/package/@solidexpert/ngx-scrollbar) [![Docs](https://img.shields.io/badge/docs-docs.solid.expert-3f78e0)](https://docs.solid.expert/library/ngx-scrollbar) [![Maintained by Solidexpert](https://img.shields.io/badge/maintained%20by-solid.expert-1f2937)](https://solid.expert)
+
+> **Documentation:** [https://docs.solid.expert/library/ngx-scrollbar](https://docs.solid.expert/library/ngx-scrollbar) · **npm:** [`@solidexpert/ngx-scrollbar`](https://www.npmjs.com/package/@solidexpert/ngx-scrollbar) · **GitHub:** [solidexpert-ltd/ngx-scrollbar](https://github.com/solidexpert-ltd/ngx-scrollbar) · **Website:** [solid.expert](https://solid.expert)
+<!-- solidexpert-ecosystem-end -->
+
 <p align="center">
   <img height="165px" width="165px" style="text-align: center;" src="https://cdn.jsdelivr.net/gh/murhafsousli/ngx-scrollbar@master/projects/ngx-scrollbar-demo/public/logo.svg">
   <h1 align="center">Angular Custom Scrollbar</h1>
